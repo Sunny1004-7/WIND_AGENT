@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+output/
+_extract_24_26.txt
+.venv/
+venv/
+*.log
